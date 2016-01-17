@@ -1,20 +1,4 @@
-# [Distpicker](https://github.com/fengyuanchen/distpicker)
-
-A jQuery plugin for picking provinces, cities and districts of China.
-
-- [Documentation](http://fengyuanchen.github.io/distpicker)
-
-
 # Getting started
-
-## Quick start
-
-Four quick start options are available:
-
-- [Download the latest release](https://github.com/fengyuanchen/distpicker/archive/master.zip).
-- Clone the repository: `git clone https://github.com/fengyuanchen/distpicker.git`.
-- Install with [NPM](http://npmjs.org): `npm install distpicker`.
-- Install with [Bower](http://bower.io): `bower install distpicker`.
 
 
 ## Installation
@@ -181,10 +165,8 @@ If you want to remove the selected districts, you can call `reset` method first 
 - Opera 19+
 - Safari 5.1+
 
-As a jQuery plugin, you can reference to the [jQuery Browser Support](http://jquery.com/browser-support/).
 
 
 
-## [License](https://github.com/fengyuanchen/distpicker/blob/master/LICENSE.md)
 
 Released under the [MIT](http://opensource.org/licenses/mit-license.html) license.
